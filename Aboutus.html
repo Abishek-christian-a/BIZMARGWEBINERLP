@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .founder-section {
+  background-color: #faf7f2;
+  padding: 80px 10%;
+  display: flex;
+  justify-content: center;
+}
+
+.founder-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  background: #072f57;
+  color: #ffffff;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  max-width: 1100px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.founder-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+}
+
+.founder-image {
+  flex: 1;
+  min-width: 300px;
+  background: #011b33;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.founder-image img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.founder-info {
+  flex: 1;
+  min-width: 300px;
+  padding: 50px;
+}
+
+.founder-info h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.founder-info h4 {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-top: 10px;
+  color: #cce5ff;
+}
+
+.linkedin-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #0a66c2;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  margin-bottom: 15px;
+}
+
+.linkedin-link:hover {
+  background-color: #004182;
+  transform: scale(1.05);
+}
+
+.linkedin-link i {
+  font-size: 1.1rem;
+}
+
+.founder-info p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 12px 0;
+  color: #d1e3f8;
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 10px;
+  color: #00d4ff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.read-more:hover {
+  color: #00ffcc;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .founder-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  .founder-info {
+    padding: 35px 25px;
+  }
+  .founder-info h2 {
+    font-size: 1.6rem;
+  }
+}
+.navbar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #ffffffcc;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.bizmarg-logo-img {
+  width: 180px;
+  height: auto;
+  filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.1));
+}
+
+.navbar-menu {
+  display: flex;
+  gap: 35px;
+}
+
+.navbar-menu a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 600;
+  font-size: 1.05rem;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.navbar-menu a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 3px;
+  bottom: -5px;
+  left: 0;
+  background: var(--primary);
+  transition: 0.3s ease;
+}
+
+.navbar-menu a:hover::after {
+  width: 100%;
+}
+
+.cta-button.register-now {
+  background: var(--gradient);
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(0, 191, 166, 0.4);
+  transition: 0.3s ease;
+}
+
+.cta-button.register-now:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #00d4ff, #00bfa6);
+}
+
+/* ===== HERO / ACHIEVEMENT SECTION ===== */
+.achievement-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 80px 60px;
+  background: linear-gradient(135deg, #e8fdfd, #ffffff);
+  border-radius: 40px;
+  margin: 60px auto;
+  width: 90%;
+  box-shadow: 0 20px 50px rgba(0, 191, 166, 0.1);
+  flex-wrap: wrap;
+}
+
+.achievement-content {
+  flex: 1;
+  min-width: 340px;
+}
+
+.achievement-image {
+  flex: 1;
+  text-align: center;
+}
+
+.achievement-image img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.achievement-image img:hover {
+  transform: scale(1.04);
+  box-shadow: 0 25px 60px rgba(0, 191, 166, 0.3);
+}
+
+/* ===== WEBINAR CARD ===== */
+.webinar-section {
+  display: flex;
+  justify-content: center;
+  padding: 80px 20px;
+}
+
+.webinar-card {
+  background: #ffffff;
+  border-left: 6px solid var(--primary);
+  border-radius: 20px;
+  padding: 50px;
+  max-width: 650px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.webinar-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 50px rgba(0, 191, 166, 0.25);
+}
+
+.webinar-card h2 {
+  color: var(--primary-dark);
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+.webinar-card p {
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+.webinar-card .cta-button {
+  display: inline-block;
+  background: var(--gradient);
+  color: #fff;
+  padding: 14px 45px;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 5px 20px rgba(0, 191, 166, 0.3);
+  transition: 0.3s ease;
+}
+
+.webinar-card .cta-button:hover {
+  transform: scale(1.05);
+}
+
+/* ===== TIMES OF INDIA IMAGE ===== */
+.times-logo {
+  display: block;
+  width: 100%;
+  max-width: 850px;
+  height: auto;
+  margin: 50px auto;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.times-logo:hover {
+  transform: scale(1.03);
+  box-shadow: 0 25px 60px rgba(0, 191, 166, 0.4);
+}
+
+/* ===== FEATURES ===== */
+.features-section {
+  background: var(--blue-dark);
+  color: #fff;
+  padding: 100px 40px;
+}
+
+.features-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.features-header h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1300px;
+  margin: auto;
+}
+
+.service-card {
+  background: #ffffff;
+  color: var(--text-dark);
+  border-radius: 20px;
+  padding: 35px;
+  text-align: left;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 191, 166, 0.3);
+}
+
+.service-card img {
+  width: 60px;
+  height: 60px;
+  background: var(--primary);
+  padding: 12px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  color: var(--primary-dark);
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+}
+
+.service-card p {
+  color: #444;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.service-card .cta-button {
+  display: inline-block;
+  background: var(--gradient);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 10px 30px;
+  border-radius: 50px;
+  transition: 0.3s ease;
+}
+
+.service-card .cta-button:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #00d4ff, #00bfa6);
+}
+/* Center the entire image container */
+.image-section {
+  display: flex;
+  justify-content: center; /* centers horizontally */
+  align-items: center;     /* centers vertically if there's height */
+  text-align: center;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Ensure the image itself fits well */
+.image-section img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 15px; /* optional rounded corners */
+  display: block;
+}
+.profile-card {
+  display: flex;
+  flex-direction: column; /* stacks image and text vertically */
+  align-items: center;    /* centers both */
+  text-align: center;
+  background-color: #002b5b; /* your dark blue */
+  padding: 30px;
+  border-radius: 20px;
+}
+
+
+    </style>
+</head>
+<body>
+    <header class="navbar-header">
+        <div class="logo-container">
+            <img src="image copy.png" alt="The Times of India Logo" class="times-logo">
+        </div>
+
+        <nav class="navbar-menu">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="Testiomal.html">Testimonial Video's</a>
+            <a href="Achievement.html" class="active">Achievement</a>
+            <a href="Aboutus.html">About us</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+         
+        <a href="client-form.html" class="cta-button register-now">Register Now</a>
+    </header>
+     <div class="founder-card">
+    <div class="founder-image">
+      <img src="sriram joshi.png" alt="Sriram Joshi - Founder & CEO" />
+    </div>
+     
+    <div class="founder-info">
+      <h2>Sriram Joshi</h2>
+      <a
+        href="https://www.linkedin.com/in/sriram-joshi-176655229/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+        target="_blank"
+        class="linkedin-link"
+      >
+        <i class="fa-brands fa-linkedin"></i>
+        View Profile
+      </a>
+
+      <h4>CEO | Business Strategist | Founder – BizMarg</h4>
+
+      <p>
+        Our founder Mr. Sriram Joshi started <strong>BizMarg</strong> with one mission:
+        to empower MSMEs and Indian startups to grow, scale, and make a lasting
+        impact. After years of working with founders, sales teams, and business
+        leaders across India, he realized a hard truth — most businesses don’t fail
+        due to lack of talent or ideas but because they lack direction, systems, and
+        strategic support.
+      </p>
+
+      <p><strong>That’s where BizMarg comes in.</strong></p>
+
+      <p>
+        “I started BizMarg because I genuinely believe MSMEs and startups are the
+        backbone of India’s economy. They just need the right guidance, tools, and
+        ecosystem to flourish, and I’ve made it my life’s mission to provide exactly
+        that.”
+      </p>
+         </div>
+     
+    </div>
+</body>
+</html>

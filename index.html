@@ -1,0 +1,1878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BizMarg - Achievement</title>
+    <link rel="stylesheet" href="styles.css"> <style>
+   /* ===========================================
+   🌟 GLOBAL THEME COLORS & BASE STYLES
+=========================================== */
+/* ==========================================
+✨ MODERN PREMIUM LANDING PAGE DESIGN
+========================================== */
+:root {
+  --primary: #7c3aed; /* purple */
+  --primary-dark: #6d28d9; /* darker purple */
+  --blue-dark: #0a192f;
+  --bg-light: #f9f9fb;
+  --text-dark: #102a43;
+  --text-light: #ffffff;
+  --shadow: rgba(0, 0, 0, 0.15);
+  --gradient: linear-gradient(135deg, #7c3aed, #a855f7);
+}
+
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+      font-family: "Poppins", sans-serif;
+          background: rgba(255,255,255,0.15);
+backdrop-filter: blur(20px);
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+}
+@keyframes bgMotion {
+  0% { background-position: 0 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0 50%; }
+}
+
+/* ===== NAVBAR ===== */
+.navbar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #ffffffcc;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.bizmarg-logo-img {
+  width: 180px;
+  height: auto;
+  filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.1));
+}
+
+.navbar-menu {
+  display: flex;
+  gap: 35px;
+}
+
+.navbar-menu a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 600;
+  font-size: 1.05rem;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.navbar-menu a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 3px;
+  bottom: -5px;
+  left: 0;
+  background: var(--primary);
+  transition: 0.3s ease;
+}
+
+.navbar-menu a:hover::after {
+  width: 100%;
+}
+
+.cta-button.register-now {
+  background: var(--gradient);
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(124, 58, 237, 0.35);
+  transition: 0.3s ease;
+}
+
+.cta-button.register-now:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #a855f7, #7c3aed);
+}
+
+/* ===== HERO / ACHIEVEMENT SECTION ===== */
+.achievement-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 80px 60px;
+  background: linear-gradient(135deg, #f5f0ff, #ffffff);
+  border-radius: 40px;
+  margin: 60px auto;
+  width: 90%;
+  box-shadow: 0 20px 50px rgba(124, 58, 237, 0.12);
+  flex-wrap: wrap;
+}
+
+.achievement-content {
+  flex: 1;
+  min-width: 340px;
+}
+
+.achievement-image {
+  flex: 1;
+  text-align: center;
+}
+
+.achievement-image img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.achievement-image img:hover {
+  transform: scale(1.04);
+  box-shadow: 0 25px 60px rgba(124, 58, 237, 0.28);
+}
+
+/* ===== WEBINAR CARD ===== */
+.webinar-section {
+  display: flex;
+  justify-content: center;
+  padding: 80px 20px;
+}
+
+.webinar-card {
+  background: #ffffff;
+  border-left: 6px solid var(--primary);
+  border-radius: 20px;
+  padding: 50px;
+  max-width: 650px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.webinar-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 50px rgba(124, 58, 237, 0.25);
+}
+
+.webinar-card h2 {
+  color: var(--primary-dark);
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+.webinar-card p {
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+.webinar-card .cta-button {
+  display: inline-block;
+  background: var(--gradient);
+  color: #fff;
+  padding: 14px 45px;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 5px 20px rgba(124, 58, 237, 0.3);
+  transition: 0.3s ease;
+}
+
+.webinar-card .cta-button:hover {
+  transform: scale(1.05);
+}
+
+/* ===== TIMES OF INDIA IMAGE ===== */
+.times-logo {
+  display: block;
+  width: 100%;
+  max-width: 850px;
+  height: auto;
+  margin: 50px auto;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.times-logo:hover {
+  transform: scale(1.03);
+  box-shadow: 0 25px 60px rgba(124, 58, 237, 0.35);
+}
+
+/* ===== FEATURES ===== */
+.features-section {
+  background: var(--blue-dark);
+  color: #fff;
+  padding: 100px 40px;
+}
+
+.features-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.features-header h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1300px;
+  margin: auto;
+}
+
+.service-card {
+  background: #ffffff;
+  color: var(--text-dark);
+  border-radius: 20px;
+  padding: 35px;
+  text-align: left;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(124, 58, 237, 0.28);
+}
+
+.service-card img {
+  width: 60px;
+  height: 60px;
+  background: var(--primary);
+  padding: 12px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  color: var(--primary-dark);
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+}
+
+.service-card p {
+  color: #444;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.service-card .cta-button {
+  display: inline-block;
+  background: var(--gradient);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 10px 30px;
+  border-radius: 50px;
+  transition: 0.3s ease;
+}
+
+.service-card .cta-button:hover {
+  transform: translateY(-3px);
+  background-image: url('Screenshot 2025-10-25 123236.png'); 
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+  .navbar-header {
+    flex-direction: column;
+    padding: 20px;
+  }
+  .achievement-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 50px 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .webinar-card {
+    padding: 35px;
+  }
+  .cta-button.register-now {
+    width: 100%;
+    text-align: center;
+  }
+  .navbar-menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+}
+.award-section {
+  background: #f9f9ff;
+  padding: 80px 8%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.award-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 50px;
+  max-width: 1200px;
+}
+
+/* Text content */
+.award-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.award-text h2 {
+  font-size: 2rem;
+  color: #0a192f;
+  margin-bottom: 10px;
+}
+
+.award-text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #334155;
+  margin-bottom: 20px;
+}
+
+.watch-video-btn {
+  background: var(--gradient);
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 6px 20px rgba(124, 58, 237, 0.3);
+  transition: all 0.3s ease;
+}
+
+.watch-video-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(124, 58, 237, 0.45);
+}
+
+/* Video container */
+.award-video {
+  flex: 1;
+  position: relative;
+  min-width: 320px;
+  max-width: 560px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.video-thumbnail {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  min-height: 400px;
+  max-height: 500px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  display: block;
+  background: #000;
+}
+
+.video-thumbnail::-webkit-media-controls-panel {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.award-video:hover .video-thumbnail {
+  transform: scale(1.02);
+  box-shadow: 0 15px 40px rgba(124, 58, 237, 0.25);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .award-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .award-text h2 {
+    font-size: 1.6rem;
+  }
+
+  .award-video {
+    max-width: 90%;
+  }
+  
+  .video-thumbnail {
+    min-height: 300px;
+  }
+}
+.founder-section {
+  background-color: #faf7f2;
+  padding: 80px 10%;
+  display: flex;
+  justify-content: center;
+}
+
+.founder-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  background: #072f57;
+  color: #ffffff;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  max-width: 1100px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.founder-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+}
+
+.founder-image {
+  flex: 1;
+  min-width: 300px;
+  background: #011b33;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.founder-image img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.founder-info {
+  flex: 1;
+  min-width: 300px;
+  padding: 50px;
+}
+
+.founder-info h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.founder-info h4 {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-top: 10px;
+  color: #cce5ff;
+}
+
+.linkedin-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #0a66c2;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  margin-bottom: 15px;
+}
+
+.linkedin-link:hover {
+  background-color: #004182;
+  transform: scale(1.05);
+}
+
+.linkedin-link i {
+  font-size: 1.1rem;
+}
+
+.founder-info p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 12px 0;
+  color: #d1e3f8;
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 10px;
+  color: #a855f7;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.read-more:hover {
+  color: #c084fc;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .founder-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  .founder-info {
+    padding: 35px 25px;
+  }
+  .founder-info h2 {
+    font-size: 1.6rem;
+  }
+}
+.founder-section {
+  background-color: #faf7f2;
+  padding: 80px 10%;
+  display: flex;
+  justify-content: center;
+}
+
+.founder-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  background: #072f57;
+  color: #ffffff;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  max-width: 1100px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.founder-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+}
+
+.founder-image {
+  flex: 1;
+  min-width: 300px;
+  background: #011b33;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.founder-image img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.founder-info {
+  flex: 1;
+  min-width: 300px;
+  padding: 50px;
+}
+
+.founder-info h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.founder-info h4 {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-top: 10px;
+  color: #cce5ff;
+}
+
+.linkedin-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #0a66c2;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  margin-bottom: 15px;
+}
+
+.linkedin-link:hover {
+  background-color: #004182;
+  transform: scale(1.05);
+}
+
+.linkedin-link i {
+  font-size: 1.1rem;
+}
+
+.founder-info p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 12px 0;
+  color: #d1e3f8;
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 10px;
+  color: #a855f7;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.read-more:hover {
+  color: #c084fc;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .founder-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  .founder-info {
+    padding: 35px 25px;
+  }
+  .founder-info h2 {
+    font-size: 1.6rem;
+  }
+}
+
+
+/* ===== LEADERSHIP / TEAM CARDS ===== */
+.team-container {
+  background-color: #faf7f2;
+  padding: 80px 10%;
+  width: 100%;
+}
+
+.team-title,
+.core-title {
+  text-align: center;
+  color: #0a192f;
+  font-weight: 700;
+  font-size: 2rem;
+  margin: 0 auto 40px auto;
+  max-width: 1100px;
+}
+
+.core-title {
+  margin-top: 60px;
+}
+
+.team-section {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.team-section.core-team-section {
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 800px;
+}
+
+.team-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.08);
+  overflow: hidden;
+  border: 1px solid #f1eefc;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.team-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(124, 58, 237, 0.2);
+}
+
+.team-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+.team-card-content {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  padding-bottom: 50px;
+}
+
+.team-card h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0a192f;
+  margin: 0 0 8px 0;
+}
+
+.team-card p {
+  font-size: 0.9rem;
+  color: #556070;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.linkedin-btn {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  background: #0a66c2;
+  color: #fff;
+  border-radius: 8px;
+  padding: 8px 14px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.linkedin-btn:hover {
+  background: #004182;
+  transform: scale(1.05);
+}
+
+.linkedin-btn i {
+  font-size: 1rem;
+}
+
+/* responsive grid */
+@media (max-width: 992px) {
+  .team-container {
+    padding: 60px 5%;
+  }
+  
+  .team-section {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+  
+  .team-section.core-team-section {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 100%;
+  }
+  
+  .team-title,
+  .core-title {
+    font-size: 1.75rem;
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .team-section {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+  }
+  
+  .team-section.core-team-section {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+  }
+  
+  .team-card img {
+    height: 260px;
+  }
+}
+
+@media (max-width: 560px) {
+  .team-container {
+    padding: 40px 20px;
+  }
+  
+  .team-title,
+  .core-title {
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+  }
+}
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* --- Footer Specific Styles --- */
+.bizmarg-footer {
+    background-color: #001f3f; /* Deep, dark blue background color */
+    color: #ffffff; /* White text color */
+    padding: 40px 20px;
+    font-size: 14px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center; /* Center-align the sections */
+}
+
+/* Logo Section */
+.logo-section {
+    padding-bottom: 20px;
+}
+
+.logo-text {
+    font-family: 'Georgia', serif; /* A placeholder font, you'd use a custom font for an exact match */
+    font-size: 32px;
+    font-weight: bold;
+    color: #ffffff; /* Assuming the logo color is white */
+}
+
+.tagline {
+    font-size: 16px;
+    color: #cccccc;
+    margin-top: 5px;
+}
+
+/* Main Content (Addresses, Nav, Social) */
+.main-footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start; /* Align items to the top of the row */
+    padding: 30px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2); /* Separator line from the image */
+}
+
+/* Address Column */
+.address-column {
+    text-align: left;
+    flex-basis: 35%; /* Takes up a proportional width */
+    line-height: 1.6;
+}
+
+.address-title {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Navigation Links */
+.footer-nav {
+    flex-basis: 35%;
+    display: flex;
+    justify-content: center;
+    gap: 25px; /* Space between links */
+    padding-top: 10px; /* Adjust alignment to visual center */
+}
+
+.footer-nav a {
+    color: #ffffff;
+    text-decoration: none;
+    white-space: nowrap; /* Prevent wrapping */
+}
+
+.footer-nav a:hover {
+    text-decoration: underline;
+    color: #4CAF50; /* Example hover color */
+}
+
+/* Social Icons */
+.social-icons {
+    flex-basis: 30%;
+    display: flex;
+    justify-content: flex-end; /* Push to the right */
+    gap: 15px;
+}
+
+.social-icons a {
+    display: block;
+    width: 35px;
+    height: 35px;
+    line-height: 35px; /* Center icon vertically */
+    text-align: center;
+    background-color: #001529; /* Darker circle background */
+    color: #ffffff;
+    border-radius: 50%;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.social-icons a:hover {
+    background-color: #4CAF50; /* Example hover color */
+}
+
+/* Horizontal Separator Line */
+.separator-line {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin: 20px 0;
+}
+
+/* Legal Section */
+.legal-section {
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.disclaimer-title, .note-title {
+    font-weight: bold;
+    margin-bottom: 5px;
+    margin-top: 10px;
+}
+
+.disclaimer-text, .note-text {
+    color: #cccccc;
+    padding: 0 50px; /* Adds spacing on the sides for readability */
+}
+
+/* Policy Links */
+.policy-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 20px 0;
+}
+
+.policy-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.policy-links a:hover {
+    text-decoration: underline;
+}
+
+/* Copyright Section */
+.copyright-section {
+    padding-top: 10px;
+    font-size: 12px;
+}
+
+.powered-by {
+    margin-top: 20px;
+}
+
+.tuskmelon-logo {
+    display: block;
+    margin: 5px auto 0;
+    /* This placeholder image uses a dark background, so let's adjust the filter 
+       to make it look like the white logo in the original image */
+    filter: invert(100%); 
+}
+
+/* --- Media Query for Responsiveness (on smaller screens) --- */
+@media (max-width: 768px) {
+    .main-footer-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .address-column {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .footer-nav {
+        flex-wrap: wrap;
+        margin-bottom: 20px;
+        gap: 15px;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+
+    .disclaimer-text, .note-text {
+        padding: 0 10px;
+    }
+}
+/* Update the social-icons block in your styles.css */
+
+.social-icons {
+    /* Retained from previous code */
+    flex-basis: 30%;
+    display: flex;
+    justify-content: flex-end; 
+    gap: 15px;
+}
+
+.social-link { /* The circular container */
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    width: 35px;
+    height: 35px;
+    background-color: #001529; /* Darker circle background */
+    border-radius: 50%;
+    transition: background-color 0.3s;
+}
+
+.social-link:hover {
+    background-color: #4CAF50; /* Example hover color */
+}
+
+.social-icon-img {
+    width: 60%; /* Controls the size of the image within the circle */
+    height: 60%;
+    object-fit: contain;
+}
+
+/* Specific styling for all icons to make them white, except Instagram (which should keep its gradient) */
+.social-icon-img {
+    /* This filter turns the colors white/light for better contrast on the dark background */
+    filter: invert(100%); 
+}
+
+/* Override the invert filter for Instagram if you want to keep its gradient color */
+.instagram-link .social-icon-img {
+    filter: none; 
+}
+
+/* If you use the specific class names from the HTML, you can target them individually: */
+.facebook-link .social-icon-img,
+.linkedin-link .social-icon-img,
+.x-link .social-icon-img {
+    filter: invert(100%); 
+}
+/* ===== RECOGNITION SECTION - ROYAL BLUE + GOLD THEME ===== */
+
+.recognition-section {
+  padding: 80px 40px;
+}
+
+.recognition-container {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: 50px;
+  border-radius: 22px;
+  padding: 45px;
+  background: linear-gradient(135deg, rgba(5, 15, 60, 0.9), rgba(10, 28, 80, 0.92));
+  box-shadow: 
+    0 12px 35px rgba(0, 0, 0, 0.6),
+    0 0 30px rgba(212,175,55,0.25);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,215,140,0.4);
+}
+
+/* Image Styling */
+.recognition-image img {
+  width: 100%;
+  border-radius: 16px;
+  border: 4px solid rgba(212,175,55,0.8);
+  box-shadow: 
+    0 18px 45px rgba(0,0,0,0.5),
+    0 0 20px rgba(255,215,140,0.6);
+}
+
+/* Heading */
+.recognition-text h2 {
+  font-size: 32px;
+  line-height: 1.4;
+  font-weight: 800;
+  color: #f9f5ea;
+  margin-bottom: 20px;
+}
+
+/* Gold Text */
+.highlight {
+  background: linear-gradient(135deg, #ffdf80, #d4af37);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sub-highlight {
+  color: #ffcc70;
+}
+
+/* Description */
+.recognition-text p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #e6e9f0;
+  margin-top: 12px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .recognition-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .recognition-image img {
+    max-width: 420px;
+    margin: auto;
+  }
+}
+/* ===== ENLARGE PARTNERS CARD ===== */
+.partners-box,
+.partners-recognition,
+.partners-section,
+.partners-container {
+    transform: scale(1.1);
+    transform-origin: center;
+}
+
+/* If your class is different, apply directly to the card */
+.partners-card {
+    width: 95% !important;
+    max-width: 1200px !important;
+    padding: 45px 60px !important;
+}
+
+/* Make heading slightly larger */
+.partners-card h2,
+.partners-card h3 {
+    font-size: 28px !important;
+}
+
+/* Increase paragraph readability */
+.partners-card p {
+    font-size: 16px !important;
+    line-height: 1.7;
+}
+
+/* Logo bigger */
+.partners-card img {
+    max-width: 200px !important;
+}
+/* ===================================================
+   🌟 PREMIUM FOOTER DESIGN — BIZMARG (ADVANCED)
+=================================================== */
+
+.bizmarg-footer {
+  background: linear-gradient(145deg, #020b24, #06163f, #020b24);
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+  padding: 70px 30px 30px;
+  font-family: "Poppins", sans-serif;
+  border-top: 2px solid rgba(255, 215, 140, 0.4);
+}
+
+.bizmarg-footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top left, rgba(255,215,140,0.1), transparent 60%),
+              radial-gradient(circle at bottom right, rgba(140,170,255,0.08), transparent 55%);
+  z-index: 0;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* ===== LOGO ===== */
+.logo-section {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.logo-text {
+  font-size: 38px;
+  font-weight: 900;
+  letter-spacing: 1.2px;
+  background: linear-gradient(135deg, #ffdf80, #d4af37);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.tagline {
+  font-size: 15px;
+  color: #dde4ff;
+  opacity: 0.9;
+}
+
+/* ===== MAIN CONTENT GRID ===== */
+.main-footer-content {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  gap: 40px;
+  padding: 35px 0;
+}
+
+/* ===== ADDRESS BLOCK ===== */
+.address-column {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #dbe3ff;
+}
+
+.address-title {
+  font-size: 16px;
+  color: #ffd770;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+/* ===== NAVIGATION ===== */
+.footer-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer-nav a {
+  text-decoration: none;
+  color: #dbe3ff;
+  font-weight: 500;
+  position: relative;
+  width: fit-content;
+  transition: 0.3s ease;
+}
+
+.footer-nav a::after {
+  content: "";
+  position: absolute;
+  height: 2px;
+  width: 0;
+  background: linear-gradient(90deg, gold, orange);
+  left: 0;
+  bottom: -4px;
+  transition: .4s;
+}
+
+.footer-nav a:hover::after {
+  width: 100%;
+}
+
+.footer-nav a:hover {
+  color: #ffd700;
+  transform: translateX(5px);
+}
+
+/* ===== SOCIAL ICONS ===== */
+.social-icons {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 15px;
+}
+
+.social-link {
+  width: 42px;
+  height: 42px;
+  background: linear-gradient(135deg, #091e54, #06163f);
+  backdrop-filter: blur(6px);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255,215,140,.3);
+  box-shadow: inset 0 0 8px rgba(255,215,140,.3),
+              0 6px 20px rgba(0,0,0,0.4);
+  transition: 0.4s ease;
+}
+
+.social-link:hover {
+  transform: translateY(-6px) scale(1.08);
+  box-shadow: 0 12px 35px rgba(255,215,140,.6);
+  background: linear-gradient(135deg, #d4af37, #ffdf80);
+}
+
+.social-icon-img {
+  width: 55%;
+  height: 55%;
+  object-fit: contain;
+  filter: invert(100%);
+}
+
+.social-link:hover .social-icon-img {
+  filter: invert(0%);
+}
+
+/* ===== SEPARATOR ===== */
+.separator-line {
+  border: none;
+  height: 1px;
+  background: linear-gradient(to right, transparent, gold, transparent);
+  margin: 35px 0;
+  opacity: .6;
+}
+
+/* ===== LEGAL TEXT ===== */
+.legal-section {
+  color: #ccd6ff;
+  font-size: 14px;
+  line-height: 1.85;
+  text-align: center;
+  max-width: 900px;
+  margin: auto;
+}
+
+.disclaimer-title,
+.note-title {
+  color: #ffdf80;
+  font-weight: bold;
+  padding-top: 10px;
+}
+
+/* ===== POLICY LINKS ===== */
+.policy-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 25px 0;
+}
+
+.policy-links a {
+  color: #ccd6ff;
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.policy-links a:hover {
+  color: gold;
+  text-decoration: underline;
+}
+
+/* ===== COPYRIGHT ===== */
+.copyright-section {
+  text-align: center;
+  font-size: 13px;
+  color: #b8c1ff;
+}
+
+.powered-by {
+  margin-top: 10px;
+}
+
+.tuskmelon-logo {
+  width: 110px;
+  filter: invert(100%);
+  margin-top: 6px;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 900px) {
+  .main-footer-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-nav a {
+    margin: auto;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
+/* ===================================
+   🎴 3D FLIP CARD SYSTEM
+=================================== */
+
+.flip-card {
+  perspective: 1200px;
+  width: 280px;
+  height: 350px;
+  cursor: pointer;
+}
+
+.flip-card-inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.9s cubic-bezier(.4, .2, .2, 1);
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+/* FRONT & BACK */
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+/* FRONT STYLE */
+.flip-card-front {
+  background: linear-gradient(135deg,#081643,#0d236c);
+  border: 1px solid rgba(255,215,140,.3);
+}
+
+.flip-card-front h3 {
+  color: gold;
+  font-size: 22px;
+}
+
+.flip-card-front p {
+  font-size: 14px;
+  opacity: .9;
+}
+
+/* BACK STYLE */
+.flip-card-back {
+  background: linear-gradient(135deg,#d4af37,#ffdf80);
+  color: #111;
+  transform: rotateY(180deg);
+}
+
+.flip-card-back h3 {
+  color: #000;
+  margin-bottom: 8px;
+}
+
+.flip-card-back p {
+  font-size: 14px;
+  color: #333;
+}
+
+.flip-card-back a {
+  margin-top: 15px;
+  display: inline-block;
+  padding: 10px 18px;
+  background: #111;
+  color: gold;
+  text-decoration: none;
+  border-radius: 20px;
+  font-size: 14px;
+  transition: .3s;
+}
+
+.flip-card-back a:hover {
+  background: black;
+  color: white;
+  transform: scale(1.05);
+}
+
+
+    </style>
+</head>
+<body>
+
+    <header class="navbar-header">
+        <div class="logo-container">
+            <img src="image copy.png" alt="The Times of India Logo" class="times-logo">
+        </div>
+
+        <nav class="navbar-menu">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="TESTIOMALVIDEO.html">Testimonial Video's</a>
+            <a href="Achievement.html">Achievement</a>
+        
+        </nav>
+         
+        <a href="client-form.html" class="cta-button register-now">Register Now</a>
+    </header>
+
+    <section class="achievement-section">
+        <div class="achievement-content">
+            
+      <div class="webinar-section">
+  <div class="webinar-card">
+    <h2>Free Webinar Session – Join Now</h2>
+    <p>
+      Join our exclusive webinar designed for business owners who want to 
+      expand, innovate, and grow with the power of <span>MSME loans.</span>
+    </p>
+
+    <p class="cta-text">
+      Register today to secure your spot,success begins with the right knowledge!
+    </p>
+
+    <a href="Client-Form.jsx" class="cta-button">Regsister now for Webinar</a>
+  </div>
+</div>
+
+
+            </div>
+        <div class="achievement-image">
+            <img src="Screenshot 2025-10-25 120939.png" alt="Dr Atul Anand, I.A.S. receiving award">
+            <span class="image-overlay-text"></span>
+        </div>
+    </section>
+     <center>
+         <a href="client-form.html" class="cta-button register-now">Register Now</a>
+       </center>
+       
+    <section class="features-section">
+        <div class="container">
+            <header class="features-header">
+                <h2>Key features that distinguish us from our competitors</h2>
+                <p>Explore our signature services crafted to simplify your startup journey - from ideation to execution, and beyond.</p>
+            </header>
+
+            <div class="features-grid">
+                
+                <div class="service-card-wrapper">
+                    <div class="service-card">
+                        <div class="card-icon">
+                            <img src="image copy 3.png" alt="Pitch Deck Presentation Icon" class="iconPitchDeck"/>
+                        </div>
+                        <h3>Pitch Deck Creation</h3>
+                        <p>Your pitch deck is your startup's first impression let's make it count...</p>
+                        <a href="client-form.html" class="cta-button register-now-card">Register Now</a>
+                    </div>
+                </div>
+
+                <div class="service-card-wrapper">
+                    <div class="service-card">
+                        <div class="card-icon">
+                             <img src="office.png" alt="Pitch Deck Presentation Icon" class="iconPitchDeck"/>
+                        </div>
+                        <h3>Company Registration</h3>
+                        <p>Avoid delays and confusion in your startup's registration process. From choosing the right entity type to handling approvals and government filings...</p>
+                        <a href="client-form.html" class="cta-button register-now-card">Register Now</a>
+                    </div>
+                </div>
+
+                <div class="service-card-wrapper">
+                    <div class="service-card">
+                        <div class="card-icon">
+                            <img src="bailout.png" alt="Funding Assistance Icon" class="iconPitchDeck"/>
+                        </div>
+                        <h3>Funding Assistance</h3>
+                        <p>Funding can fuel your growth and we help you get there. We connect startups with trusted investors, VCs, and help you apply for government grants...</p>
+                        <a href="client-form.html" class="cta-button register-now-card">Register Now</a>
+                    </div>
+                </div>
+
+                <div class="service-card-wrapper">
+                    <div class="service-card">
+                        <div class="card-icon">
+                            <img src="certificate.png" alt="Business Certifications Icon" class="iconPitchDeck"/>
+                        </div>
+                        <h3>Business Certifications</h3>
+                        <p>We simplify the process of acquiring crucial business certifications like MSME, DPIIT, ISO, FSSAI, and others. Strengthen your credibility...</p>
+                        <a href="client-form.html" class="cta-button register-now-card">Register Now</a>
+                    </div>
+                </div>
+                
+                <div class="service-card-wrapper">
+                    <div class="service-card">
+                        <div class="card-icon">
+                            <img src="planning (2).png" alt="Marketing Strategy Icon" class="iconPitchDeck"/>
+                        </div>
+                        <h3>Marketing Strategy</h3>
+                        <p>We create marketing strategies that go beyond just promotion, from defining your brand voice to launching successful campaigns...</p>
+                        <a href="client-form.html" class="cta-button register-now-card">Register Now</a>
+                    </div>
+                </div>
+
+                <div class="service-card-wrapper">
+                    <div class="service-card">
+                        <div class="card-icon">
+                            <img src="content-strategy.png" alt="Digital Marketing Icon" class="iconPitchDeck"/>
+                        </div>
+                        <h3>Digital Marketing</h3>
+                        <p>In today’s digital world, visibility drives business. We offer expert services in SEO, social media management, paid ads, and content marketing...</p>
+                        <a href="client-form.html" class="cta-button register-now-card">Register Now</a>
+                    </div>
+                </div>
+                
+                <div class="service-card-wrapper">
+                    <div class="service-card">
+                        <div class="card-icon">
+                            <img src="services.png" alt="Legal Support Icon" class="iconPitchDeck"/>
+                        </div>
+                        <h3>Legal Support</h3>
+                        <p>Protect your business with our comprehensive legal services, including trademark registrations, contract drafting, compliance management, and policy documentation...</p>
+                        <a href="client-form.html" class="cta-button register-now-card">Register Now</a>
+                    </div>
+                </div>
+                
+                <div class="service-card-wrapper">
+                    <div class="service-card">
+                        <div class="card-icon">
+                            <img src="sales.png" alt="Sales Enablement Icon" class="iconPitchDeck"/>
+                        </div>
+                        <h3>Sales Enablement</h3>
+                        <p>Turn opportunities into revenue with our sales enablement services. From developing structured sales strategies to training your team and implementing CRM tools...</p>
+                        <a href="client-form.html" class="cta-button register-now-card">Register Now</a>
+                    </div>
+                </div>
+                   
+            </div> </div> </section>
+               <section class="award-section">
+  <div class="award-container">
+    <div class="award-text">
+      <h2>🏆 Times Business Award</h2>
+      <p>
+        Recognised as <strong>Trusted Growth Partner for MSMEs & Startups</strong>
+        by <b>The Times of India</b> at the <b>11th Times Business Awards</b>.
+      </p>
+      <a
+        href="https://www.linkedin.com/posts/bizmarg-consulting-services-private-limited_timesofindia-bizmarg-timesbusinessawards-activity-7378424124110524416-F24-?utm_source=share&utm_medium=member_desktop&rcm=ACoAADzXm8ABVSrjVsZLYItl4CDOr7l6K-UJCV8"
+        target="_blank"
+        class="watch-video-btn"
+      >
+        🎥 Watch on LinkedIn
+      </a>
+    </div>
+
+    <div class="award-video">
+      <video 
+        class="video-thumbnail" 
+        controls 
+        poster="award-thumbnail.png"
+        preload="metadata"
+      >
+        <source src="ACHIEVEMENT.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+</section>
+      <section class="founder-section">
+  <div class="founder-card">
+    <div class="founder-image">
+      <img src="sriram joshi.png" alt="Sriram Joshi - Founder & CEO" />
+    </div>
+
+    <div class="founder-info">
+      <h2>Sriram Joshi</h2>
+      <a
+        href="https://www.linkedin.com/in/sriram-joshi-176655229/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+        target="_blank"
+        class="linkedin-link"
+      >
+        <i class="fa-brands fa-linkedin"></i>
+        View Profile
+      </a>
+
+      <h4>CEO | Business Strategist | Founder – BizMarg</h4>
+
+      <p>
+        Our founder Mr. Sriram Joshi started <strong>BizMarg</strong> with one mission:
+        to empower MSMEs and Indian startups to grow, scale, and make a lasting
+        impact. After years of working with founders, sales teams, and business
+        leaders across India, he realized a hard truth — most businesses don’t fail
+        due to lack of talent or ideas but because they lack direction, systems, and
+        strategic support.
+      </p>
+
+      <p><strong>That’s where BizMarg comes in.</strong></p>
+
+      <p>
+        “I started BizMarg because I genuinely believe MSMEs and startups are the
+        backbone of India’s economy. They just need the right guidance, tools, and
+        ecosystem to flourish, and I’ve made it my life’s mission to provide exactly
+        that.”
+      </p>
+
+      <a href="#" class="read-more">Read more</a>
+    </div>
+  </div>
+</section>
+
+<section class="team-container">
+  <h3 class="team-title">Leadership at a Glance</h3>
+  <section class="team-section">
+    <div class="team-card">
+      <img src="LEO AJITH.png" alt="Leo Ajith - Chief Business Officer" />
+      <div class="team-card-content">
+        <h3>Leo Ajith</h3>
+        <p>Chief Business Officer</p>
+        <a
+          href="https://www.linkedin.com/in/leo-ajith/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+          target="_blank"
+          class="linkedin-btn"
+        >
+          <i class="fa-brands fa-linkedin"></i> LinkedIn
+        </a>
+      </div>
+    </div>
+
+    <div class="team-card">
+      <img src="SRIRAM SANGEETH.png" alt="Sriram Sangeeth - Chief Sales Officer" />
+      <div class="team-card-content">
+        <h3>Sriram Sangeeth</h3>
+        <p>Chief Sales Officer</p>
+        <a
+          href="https://www.linkedin.com/in/sriram-sangeeth-13a590224/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+          target="_blank"
+          class="linkedin-btn"
+        >
+          <i class="fa-brands fa-linkedin"></i> LinkedIn
+        </a>
+      </div>
+    </div>
+
+    <div class="team-card">
+      <img src="YUSUF.png" alt="Muhammad Yusuf - Chief Operations Officer" />
+      <div class="team-card-content">
+        <h3>Muhammad Yusuf</h3>
+        <p>Chief Operations Officer</p>
+        <a
+          href="https://www.linkedin.com/in/muhammad-yusuf-a542ba360/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+          target="_blank"
+          class="linkedin-btn"
+        >
+          <i class="fa-brands fa-linkedin"></i> LinkedIn
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <h3 class="core-title">Core Team</h3>
+  <section class="team-section core-team-section">
+    <div class="team-card">
+      <img src="AMARNATH.png" alt="Amarnath C - Client Success Manager" />
+      <div class="team-card-content">
+        <h3>Amarnath C</h3>
+        <p>Client Success Manager</p>
+        <a href="https://www.linkedin.com/in/amarnath-c-b42821352/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="linkedin-btn">
+          <i class="fa-brands fa-linkedin"></i> LinkedIn
+        </a>
+      </div>
+    </div>
+
+    <div class="team-card">
+      <img src="RISHABH.png" alt="Rishabh Yadav - Growth Marketing Manager" />
+      <div class="team-card-content">
+        <h3>Rishabh Yadav</h3>
+        <p>Growth Marketing Manager</p>
+        <a href="https://www.linkedin.com/in/rishabhyyadav/" target="_blank" class="linkedin-btn">
+          <i class="fa-brands fa-linkedin"></i> LinkedIn
+        </a>
+      </div>
+      
+    </div>
+    
+  </section>
+  <section class="recognition-section">
+  <div class="recognition-container">
+    <div class="recognition-image">
+      <img src="RECONGIZATION.png" alt="StartupTN Card">
+    </div>
+    <div class="recognition-text">
+      <h2>
+        Recognised as <br>
+        <span class="highlight">Trusted Growth partner for MSMEs & Startups</span><br>
+        by The Times Of India at<br>
+        <span class="sub-highlight">Times Business Awards 11th edition</span>
+      </h2>
+      <p>
+        StartupTN has built a thriving ecosystem where founders matter and growth is celebrated.
+        BizMarg brings dedicated growth support within the ecosystem, giving founders access to 
+        proven frameworks, expert guidance, and genuine partnership designed to accelerate their journey.
+      </p>
+    </div>
+  </div>
+</section>
+</section>
+   <div style="height: 50vh; background-color: #f0f0f0; text-align: center; padding-top: 100px;">
+        </div>
+
+    <footer class="bizmarg-footer">
+        <div class="footer-container">
+            
+            <div class="logo-section">
+                <h1 class="logo-text">BizMarg</h1>
+                <p class="tagline">The Growth Path for MSMEs & Startups.</p>
+            </div>
+
+            <div class="main-footer-content">
+                <div class="address-column">
+                    <p class="address-title">Address:</p>
+                    <p>63B, 1st Floor, Janakpuri 1st Street, Velachery, Chennai-600042</p>
+                    <br>
+                    <p>Cosmos Gardens, Plot No. 26, Next to Foundree Preschool Road, Near Cafe Peter, Baner, Pune-411045</p>
+                </div>
+                
+                <nav class="footer-nav">
+                    <a href="#">Home</a>
+                    <a href="#">Services</a>
+                    <a href="#">About Us</a>
+                    <a href="#">FAQ's</a>
+                    <a href="#">Contact Us</a>
+                </nav>
+                 <div class="social-icons">
+    <a href="https://www.facebook.com/p/BizMarg-Consulting-Services-Pvt-Ltd-61578658029489/" aria-label="Facebook" class="social-link">
+        <img src="facebook.png" alt="Facebook" class="social-icon-img">
+    </a>
+    <a href="https://www.linkedin.com/company/bizmarg-consulting-services-private-limited/posts/" aria-label="LinkedIn" class="social-link">
+        <img src="social.png" alt="LinkedIn" class="social-icon-img">
+    </a>
+    <a href="https://x.com/Bizmargservices" aria-label="X (Twitter)" class="social-link">
+        <img src="hastag.png" alt="X (Twitter)" class="social-icon-img">
+    </a>
+    <a href="https://www.instagram.com/bizmargofficial?igsh=dWhqM2JyZGF6eTg0" aria-label="Instagram" class="social-link">
+        <img src="instagram.png" alt="Instagram" class="social-icon-img">
+    </a>
+</div>
+            </div>
+
+            <hr class="separator-line">
+
+            <div class="legal-section">
+                <p class="disclaimer-title">Disclaimer:</p>
+                <p class="disclaimer-text">BizMarg Consulting Services Private Limited is a business consultancy firm that offers guidance, advisory, and consultation services only. Please note that we do not offer any form of financial, legal, or regulatory guarantees.</p>
+
+                <p class="note-title">Note:</p>
+                <p class="note-text">Payments for services are accepted only in the name of BizMarg Consulting Services Private Limited. The payment must be made exclusively to our official Current Account via NEFT, IMPS, RTGS, or through approved digital payment gateways such as Cashfree and Razorpay. We do not accept any payments made to personal accounts or under any other name. Clients are advised to verify the account details before initiating any transactions. BizMarg is not responsible for any loss arising from payments made outside these authorized channels.</p>
+            </div>
+
+            <hr class="separator-line">
+
+            <div class="policy-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Refund Policy</a>
+            </div>
+
+            <div class="copyright-section">
+                <p>© 2025 Bizmarg. All rights reserved</p>
+                <p class="powered-by">Powered by</p>
+                <img src="https://via.placeholder.com/100x20" alt="Tuskmelon Logo" class="tuskmelon-logo">
+            </div>
+             
+        </div>
+    </footer>
+</body>
+</html>
